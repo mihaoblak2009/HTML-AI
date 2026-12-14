@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>Konfigurator vozila | AvtoSalon Horizon</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%230f2342'/><line x1='18' y1='50' x2='82' y2='50' stroke='%230d9488' stroke-width='7'/><line x1='50' y1='22' x2='50' y2='78' stroke='%23e11d48' stroke-width='7'/></svg>">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div id="glavni-okvir" class="zabojnik">
+
+        <nav class="navigacija" aria-label="Glavna navigacija">
+            <a href="index.html" class="logotip" target="_blank" rel="noopener noreferrer"><span class="horizon-znak" aria-hidden="true"></span>HORIZON <strong>MOTORS</strong></a>
+            <div class="nav-povezave">
+                <a href="index.html#o-nas" target="_blank" rel="noopener noreferrer">O salonu</a>
+                <a href="index.html#vozila" target="_blank" rel="noopener noreferrer">Vozila (6)</a>
+                <a href="index.html#financiranje" target="_blank" rel="noopener noreferrer">Leasing</a>
+                <a href="index.html#cenik" target="_blank" rel="noopener noreferrer">Cenik</a>
+                <a href="konfigurator.html" class="aktivna-povezava">Konfigurator</a>
+                <a href="index.html#kontakt" target="_blank" rel="noopener noreferrer">Kontakt</a>
+            </div>
+        </nav>
+
+        <header class="konf-glava odkriti vidno">
+            <span class="znacka"><span class="utrip-pika"></span> INTERAKTIVNI STUDIO 2026</span>
+            <h1>Konfigurator vašega sanjskega vozila</h1>
+            <p class="podnaslov">Izberite model vozila, barvni odtenek karoserije, platišča, notranjost in pakete opreme z <em>takojšnjim izračunom končne cene</em>.</p>
+        </header>
+
+        <div class="konfigurator-sistem">
+
+            <div class="predogled-stolpec">
+                <div class="predogled-oder">
+                    <span class="oder-oznaka" id="oder-oznaka-tekst">HORIZON E-SPORT • 310 kW</span>
+                    <div class="avto-platno aktivno-platno">
+                        <img id="konf-slika" src="../slike/avto1.jpg" alt="Predogled izbranega vozila">
+                    </div>
+                    <div class="barvni-trak-predogled">
+                        <span>Izbran lak: <strong id="izpis-barve">Polarno bela</strong></span>
+                        <span class="barvni-krog" id="krog-barve" style="background:#f8fafc;"></span>
+                    </div>
+                </div>
+
+                <div class="povzetek-kartica">
+                    <h3>Vaša konfiguracija</h3>
+                    <ul class="povzetek-seznam">
+                        <li><span>Model:</span> <strong id="pov-model">Horizon E-Sport (44.800 €)</strong></li>
+                        <li><span>Barva karoserije:</span> <strong id="pov-barva">Polarno bela (+0 €)</strong></li>
+                        <li><span>Platišča:</span> <strong id="pov-platisca">19" Aero aluminijasta (+0 €)</strong></li>
+                        <li><span>Notranjost:</span> <strong id="pov-notranjost">Športna tkanina / mikrovlakna (+0 €)</strong></li>
+                        <li><span>Paket opreme:</span> <strong id="pov-paket">Serijski asistenčni paket (+0 €)</strong></li>
+                    </ul>
+                    <div class="skupna-cena-pas">
+                        <span>Skupna cena z DDV:</span>
+                        <strong id="skupna-cena">44.800 €</strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="moznosti-stolpec">
+
+                <div class="korak-okvir">
+                    <h3>1. Izberite model vozila</h3>
+                    <div class="gumbi-mreza" id="izbira-modela">
+                        <button type="button" class="izbirni-gumb izbrano" data-naziv="Horizon E-Sport" data-cena="44800" data-slika="../slike/avto1.jpg" data-info="HORIZON E-SPORT • 310 kW">
+                            <strong>Horizon E-Sport</strong><span>Od 44.800 €</span>
+                        </button>
+                        <button type="button" class="izbirni-gumb" data-naziv="Horizon Touring SUV" data-cena="32500" data-slika="../slike/avto2.jpg" data-info="HORIZON TOURING SUV • 4X4">
+                            <strong>Horizon Touring SUV</strong><span>Od 32.500 €</span>
+                        </button>
+                        <button type="button" class="izbirni-gumb" data-naziv="Horizon City 1.2" data-cena="19900" data-slika="../slike/avto3.jpg" data-info="HORIZON CITY 1.2 • 85 kW">
+                            <strong>Horizon City 1.2</strong><span>Od 19.900 €</span>
+                        </button>
+                        <button type="button" class="izbirni-gumb" data-naziv="Horizon Executive GT" data-cena="49500" data-slika="../slike/avto4.jpg" data-info="HORIZON EXECUTIVE GT • HIBRID">
+                            <strong>Horizon Executive GT</strong><span>Od 49.500 €</span>
+                        </button>
+                        <button type="button" class="izbirni-gumb" data-naziv="Horizon Roadster S" data-cena="41200" data-slika="../slike/avto5.jpg" data-info="HORIZON ROADSTER S • TURBO">
+                            <strong>Horizon Roadster S</strong><span>Od 41.200 €</span>
+                        </button>
+                        <button type="button" class="izbirni-gumb" data-naziv="Horizon Pulse EV" data-cena="36900" data-slika="../slike/avto6.jpg" data-info="HORIZON PULSE EV • 540 km">
+                            <strong>Horizon Pulse EV</strong><span>Od 36.900 €</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="korak-okvir">
+                    <h3>2. Barva zunanjosti</h3>
+                    <div class="barve-izbirnik" id="izbira-barve">
+                        <button type="button" class="barva-gumb izbrana-barva" data-barva="Polarno bela" data-doplacilo="0" data-hex="#f8fafc" style="background:#f8fafc;" title="Polarno bela (0 €)"></button>
+                        <button type="button" class="barva-gumb" data-barva="Nočno modra metalik" data-doplacilo="750" data-hex="#0f2342" style="background:#0f2342;" title="Nočno modra (+750 €)"></button>
+                        <button type="button" class="barva-gumb" data-barva="Smaragdno zelena" data-doplacilo="890" data-hex="#0d9488" style="background:#0d9488;" title="Smaragdno zelena (+890 €)"></button>
+                        <button type="button" class="barva-gumb" data-barva="Škrlatno rdeča" data-doplacilo="950" data-hex="#e11d48" style="background:#e11d48;" title="Škrlatno rdeča (+950 €)"></button>
+                        <button type="button" class="barva-gumb" data-barva="Sončno jantarna" data-doplacilo="850" data-hex="#d97706" style="background:#d97706;" title="Sončno jantarna (+850 €)"></button>
+                    </div>
+                </div>
+
+                <div class="korak-okvir">
+                    <h3>3. Platišča</h3>
+                    <div class="seznam-moznosti" id="izbira-platisc">
+                        <button type="button" class="kartica-moznost izbrano" data-naziv='19" Aero aluminijasta' data-doplacilo="0">
+                            <strong>19" Aero aluminijasta platišča</strong><span>Vključeno v osnovno ceno (0 €)</span>
+                        </button>
+                        <button type="button" class="kartica-moznost" data-naziv='20" Performance dvobarvna' data-doplacilo="1200">
+                            <strong>20" Performance dvobarvna platišča</strong><span>Doplačilo +1.200 €</span>
+                        </button>
+                        <button type="button" class="kartica-moznost" data-naziv='21" Forged Carbon Edition' data-doplacilo="2150">
+                            <strong>21" Forged Carbon Edition</strong><span>Doplačilo +2.150 €</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="korak-okvir">
+                    <h3>4. Oblazinjenje notranjosti</h3>
+                    <div class="seznam-moznosti" id="izbira-notranjosti">
+                        <button type="button" class="kartica-moznost izbrano" data-naziv="Športna tkanina / mikrovlakna" data-doplacilo="0">
+                            <strong>Športna tkanina / mikrovlakna</strong><span>Vključeno v osnovno ceno (0 €)</span>
+                        </button>
+                        <button type="button" class="kartica-moznost" data-naziv="Perforirano Nappa usnje + prezračevanje" data-doplacilo="1650">
+                            <strong>Perforirano Nappa usnje + prezračevanje</strong><span>Doplačilo +1.650 €</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="korak-okvir">
+                    <h3>5. Paket tehnologije</h3>
+                    <div class="seznam-moznosti" id="izbira-paketa">
+                        <button type="button" class="kartica-moznost izbrano" data-naziv="Serijski asistenčni paket" data-doplacilo="0">
+                            <strong>Serijski asistenčni paket</strong><span>Radarski tempomat, LED žarometi (0 €)</span>
+                        </button>
+                        <button type="button" class="kartica-moznost" data-naziv="Paket Vision 360° + Matrix LED" data-doplacilo="1450">
+                            <strong>Paket Vision 360° + Matrix LED</strong><span>Kamera 360°, Head-Up zaslon (+1.450 €)</span>
+                        </button>
+                        <button type="button" class="kartica-moznost" data-naziv="Paket Horizon Ultimate" data-doplacilo="2800">
+                            <strong>Paket Horizon Ultimate</strong><span>Avtopilot Pro, 3D ozvočenje, panoramska streha (+2.800 €)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="korak-okvir">
+                    <h3>6. Pošlji povpraševanje</h3>
+                    <form id="konf-obrazec">
+                        <div class="obrazec-vrstica">
+                            <input type="text" placeholder="Ime in priimek" required>
+                            <input type="email" placeholder="E-poštni naslov" required>
+                        </div>
+                        <button type="submit" class="gumb-primarni polna-sirina">Prejmi uradno ponudbo</button>
+                    </form>
+                    <div id="konf-potrditev" class="potrditev-okno" style="display:none; margin-top:14px;">
+                        <strong>Ponudba je pripravljena!</strong> Vaša konfiguracija je bila uspešno poslana svetovalcu AvtoSalona Horizon.
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer class="noga">
+            <div class="noga-mreza">
+                <div>
+                    <h2>AvtoSalon Horizon – Konfigurator 2026</h2>
+                    <p>Vse cene vključujejo DDV in 5-letno tovarniško garancijo.</p>
+                </div>
+                <div class="noga-povezave">
+                    <p><a href="index.html" target="_blank" rel="noopener noreferrer">← Nazaj na domačo stran</a></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        document.addEventListener('gesturestart', e => e.preventDefault(), { passive: false });
+        document.addEventListener('touchmove', e => { if (e.touches && e.touches.length > 1) e.preventDefault(); }, { passive: false });
+        let lastTap = 0;
+        document.addEventListener('touchend', e => {
+            const now = Date.now();
+            if (now - lastTap <= 300) e.preventDefault();
+            lastTap = now;
+        }, { passive: false });
+        document.addEventListener('wheel', e => { if (e.ctrlKey) e.preventDefault(); }, { passive: false });
+        document.addEventListener('keydown', e => {
+            if ((e.ctrlKey || e.metaKey) && ['+', '-', '=', '0'].includes(e.key)) e.preventDefault();
+        });
+
+        const stanje = {
+            model: 'Horizon E-Sport',
+            osnovnaCena: 44800,
+            barva: 'Polarno bela',
+            cenaBarve: 0,
+            platisca: '19" Aero aluminijasta',
+            cenaPlatisc: 0,
+            notranjost: 'Športna tkanina / mikrovlakna',
+            cenaNotranjosti: 0,
+            paket: 'Serijski asistenčni paket',
+            cenaPaketa: 0
+        };
+
+        function osveziPovzetek() {
+            const skupaj = stanje.osnovnaCena + stanje.cenaBarve + stanje.cenaPlatisc + stanje.cenaNotranjosti + stanje.cenaPaketa;
+            document.getElementById('pov-model').textContent = `${stanje.model} (${stanje.osnovnaCena.toLocaleString('sl-SI')} €)`;
+            document.getElementById('pov-barva').textContent = `${stanje.barva} (+${stanje.cenaBarve.toLocaleString('sl-SI')} €)`;
+            document.getElementById('pov-platisca').textContent = `${stanje.platisca} (+${stanje.cenaPlatisc.toLocaleString('sl-SI')} €)`;
+            document.getElementById('pov-notranjost').textContent = `${stanje.notranjost} (+${stanje.cenaNotranjosti.toLocaleString('sl-SI')} €)`;
+            document.getElementById('pov-paket').textContent = `${stanje.paket} (+${stanje.cenaPaketa.toLocaleString('sl-SI')} €)`;
+            document.getElementById('skupna-cena').textContent = `${skupaj.toLocaleString('sl-SI')} €`;
+        }
+
+        document.querySelectorAll('#izbira-modela .izbirni-gumb').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#izbira-modela .izbirni-gumb').forEach(b => b.classList.remove('izbrano'));
+                btn.classList.add('izbrano');
+                stanje.model = btn.dataset.naziv;
+                stanje.osnovnaCena = Number(btn.dataset.cena);
+                const img = document.getElementById('konf-slika');
+                img.style.opacity = '0.2';
+                setTimeout(() => {
+                    img.src = btn.dataset.slika;
+                    img.style.opacity = '1';
+                }, 160);
+                document.getElementById('oder-oznaka-tekst').textContent = btn.dataset.info;
+                osveziPovzetek();
+            });
+        });
+
+        document.querySelectorAll('#izbira-barve .barva-gumb').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('#izbira-barve .barva-gumb').forEach(b => b.classList.remove('izbrana-barva'));
+                btn.classList.add('izbrana-barva');
+                stanje.barva = btn.dataset.barva;
+                stanje.cenaBarve = Number(btn.dataset.doplacilo);
+                document.getElementById('izpis-barve').textContent = stanje.barva;
+                document.getElementById('krog-barve').style.background = btn.dataset.hex;
+                osveziPovzetek();
+            });
+        });
+
+        function poveziMoznosti(skupinaId, kljucNaziv, kljucCena) {
+            document.querySelectorAll(`#${skupinaId} .kartica-moznost`).forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll(`#${skupinaId} .kartica-moznost`).forEach(b => b.classList.remove('izbrano'));
+                    btn.classList.add('izbrano');
+                    stanje[kljucNaziv] = btn.dataset.naziv;
+                    stanje[kljucCena] = Number(btn.dataset.doplacilo);
+                    osveziPovzetek();
+                });
+            });
+        }
+
+        poveziMoznosti('izbira-platisc', 'platisca', 'cenaPlatisc');
+        poveziMoznosti('izbira-notranjosti', 'notranjost', 'cenaNotranjosti');
+        poveziMoznosti('izbira-paketa', 'paket', 'cenaPaketa');
+
+        document.getElementById('konf-obrazec').addEventListener('submit', e => {
+            e.preventDefault();
+            document.getElementById('konf-potrditev').style.display = 'block';
+        });
+    </script>
+</body>
+</html>

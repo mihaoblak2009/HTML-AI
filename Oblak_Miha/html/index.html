@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>AvtoSalon Horizon – Premium avtomobilski salon</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='44' fill='%230f2342'/><line x1='18' y1='50' x2='82' y2='50' stroke='%230d9488' stroke-width='7'/><line x1='50' y1='22' x2='50' y2='78' stroke='%23e11d48' stroke-width='7'/></svg>">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <div id="glavni-okvir" class="zabojnik">
+
+        <nav class="navigacija" aria-label="Glavna navigacija">
+            <a href="index.html" class="logotip"><span class="horizon-znak" aria-hidden="true"></span>HORIZON <strong>MOTORS</strong></a>
+            <div class="nav-povezave">
+                <a href="#o-nas">O salonu</a>
+                <a href="#vozila">Vozila (6)</a>
+                <a href="#financiranje">Leasing</a>
+                <a href="#cenik">Cenik</a>
+                <a href="konfigurator.html" target="_blank" rel="noopener noreferrer">Konfigurator</a>
+                <a href="#kontakt">Kontakt</a>
+            </div>
+        </nav>
+
+        <header class="hero-pas odkriti vidno">
+            <div class="hero-vsebina">
+                <span class="znacka"><span class="utrip-pika"></span> KOLEKCIJA 2026 • NAPREDEK V TEHNIKI</span>
+                <h1>Prihodnost vožnje, oblikovana za vas.</h1>
+                <p class="podnaslov">Doživite novo generacijo mobilnosti: <strong>športni električni kupeji</strong>, <em>luksuzne poslovne limuzine</em> in prostorni družinski terenci s takojšnjo dobavo.</p>
+                <div class="hero-gumbi">
+                    <a href="konfigurator.html" class="gumb-primarni" target="_blank" rel="noopener noreferrer">Odpri 3D Konfigurator →</a>
+                    <a href="#vozila" class="gumb-sekundarni">Razišči 6 modelov</a>
+                    <button type="button" class="gumb-poudarek" onclick="odpriModal('Horizon E-Sport')">Testna vožnja</button>
+                </div>
+            </div>
+            <div class="hero-slika-okvir">
+                <div class="hero-oznaka-slika">NOVO V SALONU • 310 kW</div>
+                <img src="../slike/avto1.jpg" alt="Vodilni model Horizon E-Sport v salonu">
+            </div>
+        </header>
+
+        <section class="statistika-pas odkriti vidno" aria-label="Ključne prednosti">
+            <div class="stat-kartica">
+                <span class="stat-stevilka">6+</span>
+                <span class="stat-opis">Modelov na zalogi</span>
+            </div>
+            <div class="stat-kartica">
+                <span class="stat-stevilka">5 let</span>
+                <span class="stat-opis">Tovarniške garancije</span>
+            </div>
+            <div class="stat-kartica">
+                <span class="stat-stevilka">24 ur</span>
+                <span class="stat-opis">Do testne vožnje</span>
+            </div>
+        </section>
+
+        <hr>
+
+        <section id="o-nas" class="sekcija odkriti">
+            <div class="o-nas-mreza">
+                <div class="o-nas-glavno">
+                    <span class="znacka">O SALONU HORIZON</span>
+                    <h2>Zakaj izbrati AvtoSalon Horizon?</h2>
+                    <p>V AvtoSalonu Horizon združujemo sodoben dizajn, napredne asistenčne sisteme in popolnoma pregleden nakupni proces. Vsako vozilo pred predajo strokovno pregledamo v 120 točkah, kar vam zagotavlja <strong>popolno varnost in brezskrbnost</strong> na vsaki poti.</p>
+                    <p>Naša ekipa svetovalcev vam pomaga pri izbiri <em>idealnega pogona in opreme</em> ter uredi ugodno financiranje ali menjavo vašega obstoječega vozila staro za novo.</p>
+                </div>
+                <div class="o-nas-stranski">
+                    <div class="mini-stojalo">
+                        <strong>120 točk</strong>
+                        <span>Strokovnega pregleda pred vsako predajo vozila</span>
+                    </div>
+                    <div class="mini-stojalo">
+                        <strong>Staro za novo</strong>
+                        <span>Hitra ocena in odkup vašega obstoječega vozila</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vozila" class="sekcija odkriti">
+            <div class="sekcija-glava">
+                <div>
+                    <h2>Naša flota vozil (6 modelov)</h2>
+                    <p>Filtrirajte ponudbo po vrsti pogona ali kliknite <strong>Podrobnosti</strong> za tehnične specifikacije:</p>
+                </div>
+                <div class="filtri-orodjarna" role="group" aria-label="Filtriranje vozil">
+                    <button type="button" class="filter-gumb aktivni-filter" data-filter="vse">Vsa vozila (6)</button>
+                    <button type="button" class="filter-gumb" data-filter="elektro">Električna</button>
+                    <button type="button" class="filter-gumb" data-filter="hibrid">Hibridna</button>
+                    <button type="button" class="filter-gumb" data-filter="sport">Športna / Bencinska</button>
+                </div>
+            </div>
+
+            <div class="galerija" id="galerija-vozil">
+                <article class="kartica-avto" data-kategorija="elektro sport">
+                    <div class="slika-ovoj">
+                        <span class="slika-znacilka">0–100 km/h: 3,8 s</span>
+                        <img src="../slike/avto1.jpg" alt="Športni električni kupe Horizon E-Sport v salonu">
+                    </div>
+                    <div class="kartica-vsebina">
+                        <span class="oznaka-modela">ELEKTRIČNI KUPE • 310 kW</span>
+                        <h3>Horizon E-Sport</h3>
+                        <p>Dinamičen športni kupe s pospeškom do 100 km/h v 3,8 s, 620 km dosega in pametnim avtopilotom.</p>
+                        <div class="kartica-noga">
+                            <span class="kartica-cena">44.800 €</span>
+                            <div class="kartica-akcije">
+                                <button type="button" class="gumb-mini-spec" onclick="odpriSpecifikacije('avto1')">Podrobnosti</button>
+                                <button type="button" class="gumb-mini" onclick="odpriModal('Horizon E-Sport')">Vožnja</button>
+                            </div>
+                        </div>
+                        <div id="podrobnosti-avto1" class="razsiritev-panel">
+                            <p class="razsiritev-naslov"><strong>Tehnični podatki – Horizon E-Sport</strong></p>
+                            <p>Moč: 310 kW (421 KM) • Baterija: 88 kWh • Pospešek 0–100 km/h: 3,8 s • Največja hitrost: 235 km/h • Serijsko: panoramska streha, avtopilot in športno podvozje.</p>
+                            <a href="#vozila" class="zapri-povezavo">Zapri podrobnosti ↑</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="kartica-avto" data-kategorija="hibrid">
+                    <div class="slika-ovoj">
+                        <span class="slika-znacilka">4x4 • 7 SEDEŽEV</span>
+                        <img src="../slike/avto2.jpg" alt="Prostoren družinski SUV Horizon Touring na cesti v naravi">
+                    </div>
+                    <div class="kartica-vsebina">
+                        <span class="oznaka-modela">DRUŽINSKI 4X4 • 7 SEDEŽEV</span>
+                        <h3>Horizon Touring SUV</h3>
+                        <p>Prostoren terenec s štirikolesnim pogonom, kamero 360° in velikim prtljažnikom za dolga družinska potovanja.</p>
+                        <div class="kartica-noga">
+                            <span class="kartica-cena">32.500 €</span>
+                            <div class="kartica-akcije">
+                                <button type="button" class="gumb-mini-spec" onclick="odpriSpecifikacije('avto2')">Podrobnosti</button>
+                                <button type="button" class="gumb-mini" onclick="odpriModal('Horizon Touring SUV')">Vožnja</button>
+                            </div>
+                        </div>
+                        <div id="podrobnosti-avto2" class="razsiritev-panel">
+                            <p class="razsiritev-naslov"><strong>Tehnični podatki – Horizon Touring SUV</strong></p>
+                            <p>Moč: 165 kW (224 KM) • Pogon: hibrid 4x4 • Prtljažnik: do 1.980 l • Serijsko: kamera 360°, ogrevani sedeži in prilagodljivi tempomat.</p>
+                            <a href="#vozila" class="zapri-povezavo">Zapri podrobnosti ↑</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="kartica-avto" data-kategorija="sport">
+                    <div class="slika-ovoj">
+                        <span class="slika-znacilka">PORABA 4,7 l/100 km</span>
+                        <img src="../slike/avto3.jpg" alt="Kompaktni mestni avtomobil Horizon City 1.2 v modri barvi">
+                    </div>
+                    <div class="kartica-vsebina">
+                        <span class="oznaka-modela">MESTNI KOMPAKT • NIZKA PORABA</span>
+                        <h3>Horizon City 1.2</h3>
+                        <p>Okreten in varčen mestni avtomobil z LED žarometi, parkirnimi senzorji ter brezžično povezavo pametnega telefona.</p>
+                        <div class="kartica-noga">
+                            <span class="kartica-cena">19.900 €</span>
+                            <div class="kartica-akcije">
+                                <button type="button" class="gumb-mini-spec" onclick="odpriSpecifikacije('avto3')">Podrobnosti</button>
+                                <button type="button" class="gumb-mini" onclick="odpriModal('Horizon City 1.2')">Vožnja</button>
+                            </div>
+                        </div>
+                        <div id="podrobnosti-avto3" class="razsiritev-panel">
+                            <p class="razsiritev-naslov"><strong>Tehnični podatki – Horizon City 1.2</strong></p>
+                            <p>Moč: 85 kW (115 KM) • Povprečna poraba: 4,7 l/100 km • Menjalnik: 6-stopenjski • Serijsko: LED luči, parkirni senzorji in pametni zaslon na dotik.</p>
+                            <a href="#vozila" class="zapri-povezavo">Zapri podrobnosti ↑</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="kartica-avto" data-kategorija="hibrid">
+                    <div class="slika-ovoj">
+                        <span class="slika-znacilka">ZRAČNO VZMETENJE</span>
+                        <img src="../slike/avto4.jpg" alt="Luksuzna temno siva limuzina Horizon Executive GT">
+                    </div>
+                    <div class="kartica-vsebina">
+                        <span class="oznaka-modela">POSLOVNA LIMUZINA • HIBRID</span>
+                        <h3>Horizon Executive GT</h3>
+                        <p>Prestižna limuzina z zračnim vzmetenjem, usnjenimi masažnimi sedeži in vrhunskim prostorskim ozvočenjem.</p>
+                        <div class="kartica-noga">
+                            <span class="kartica-cena">49.500 €</span>
+                            <div class="kartica-akcije">
+                                <button type="button" class="gumb-mini-spec" onclick="odpriSpecifikacije('avto4')">Podrobnosti</button>
+                                <button type="button" class="gumb-mini" onclick="odpriModal('Horizon Executive GT')">Vožnja</button>
+                            </div>
+                        </div>
+                        <div id="podrobnosti-avto4" class="razsiritev-panel">
+                            <p class="razsiritev-naslov"><strong>Tehnični podatki – Horizon Executive GT</strong></p>
+                            <p>Moč: 240 kW (326 KM) • Pogon: priključni hibrid • Električni doseg: do 95 km • Serijsko: zračno vzmetenje, usnjeni sedeži z masažo in 3D ozvočenje.</p>
+                            <a href="#vozila" class="zapri-povezavo">Zapri podrobnosti ↑</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="kartica-avto" data-kategorija="sport">
+                    <div class="slika-ovoj">
+                        <span class="slika-znacilka">286 KM • KABRIOLET</span>
+                        <img src="../slike/avto5.jpg" alt="Rdeči športni kabriolet Horizon Roadster S na obalni cesti">
+                    </div>
+                    <div class="kartica-vsebina">
+                        <span class="oznaka-modela">ŠPORTNI KABRIOLET • TURBO</span>
+                        <h3>Horizon Roadster S</h3>
+                        <p>Eleganten dvosedežni kabriolet z električno zložljivo streho in športnim izpušnim sistemom za čisti užitek v vožnji.</p>
+                        <div class="kartica-noga">
+                            <span class="kartica-cena">41.200 €</span>
+                            <div class="kartica-akcije">
+                                <button type="button" class="gumb-mini-spec" onclick="odpriSpecifikacije('avto5')">Podrobnosti</button>
+                                <button type="button" class="gumb-mini" onclick="odpriModal('Horizon Roadster S')">Vožnja</button>
+                            </div>
+                        </div>
+                        <div id="podrobnosti-avto5" class="razsiritev-panel">
+                            <p class="razsiritev-naslov"><strong>Tehnični podatki – Horizon Roadster S</strong></p>
+                            <p>Moč: 210 kW (286 KM) • Pospešek 0–100 km/h: 4,6 s • Streha: električno zložljiva (11 s) • Serijsko: športni sedeži, Apple CarPlay in Android Auto.</p>
+                            <a href="#vozila" class="zapri-povezavo">Zapri podrobnosti ↑</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="kartica-avto" data-kategorija="elektro">
+                    <div class="slika-ovoj">
+                        <span class="slika-znacilka">DOSEG 540 km</span>
+                        <img src="../slike/avto6.jpg" alt="Futuristični beli električni križanec Horizon Pulse EV">
+                    </div>
+                    <div class="kartica-vsebina">
+                        <span class="oznaka-modela">ELEKTRIČNI KRIŽANEC • 540 km</span>
+                        <h3>Horizon Pulse EV</h3>
+                        <p>Sodoben električni križanec s hitrim polnjenjem do 80 % v 22 minutah, toplotno črpalko in digitalnim kokpitom.</p>
+                        <div class="kartica-noga">
+                            <span class="kartica-cena">36.900 €</span>
+                            <div class="kartica-akcije">
+                                <button type="button" class="gumb-mini-spec" onclick="odpriSpecifikacije('avto6')">Podrobnosti</button>
+                                <button type="button" class="gumb-mini" onclick="odpriModal('Horizon Pulse EV')">Vožnja</button>
+                            </div>
+                        </div>
+                        <div id="podrobnosti-avto6" class="razsiritev-panel">
+                            <p class="razsiritev-naslov"><strong>Tehnični podatki – Horizon Pulse EV</strong></p>
+                            <p>Moč: 180 kW (245 KM) • Doseg WLTP: 540 km • Polnjenje DC: 10–80 % v 22 min • Serijsko: toplotna črpalka, digitalni merilniki in ogrevan volan.</p>
+                            <a href="#vozila" class="zapri-povezavo">Zapri podrobnosti ↑</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="financiranje" class="sekcija kalkulator-okvir odkriti">
+            <div class="kalkulator-glava">
+                <span class="znacka">INTERAKTIVNI IZRAČUN</span>
+                <h2>Informativni izračun mesečnega obroka</h2>
+                <p>Izberite vozilo, višino pologa in dobo odplačevanja ter takoj preverite okviren mesečni obrok:</p>
+            </div>
+            <div class="kalkulator-mreza">
+                <div class="kalkulator-kontrole">
+                    <label class="polje-skupina">
+                        <span>Izbrani model vozila:</span>
+                        <select id="kalk-model">
+                            <option value="19900">Horizon City 1.2 (19.900 €)</option>
+                            <option value="32500">Horizon Touring SUV (32.500 €)</option>
+                            <option value="36900">Horizon Pulse EV (36.900 €)</option>
+                            <option value="41200">Horizon Roadster S (41.200 €)</option>
+                            <option value="44800" selected>Horizon E-Sport (44.800 €)</option>
+                            <option value="49500">Horizon Executive GT (49.500 €)</option>
+                        </select>
+                    </label>
+                    <label class="polje-skupina">
+                        <span>Polog: <strong id="polog-izpis">20 % (8.960 €)</strong></span>
+                        <input type="range" id="kalk-polog" min="0" max="50" step="5" value="20">
+                    </label>
+                    <label class="polje-skupina">
+                        <span>Doba odplačevanja: <strong id="meseci-izpis">72 mesecev (6 let)</strong></span>
+                        <input type="range" id="kalk-meseci" min="24" max="84" step="12" value="72">
+                    </label>
+                </div>
+                <div class="kalkulator-rezultat">
+                    <span class="rezultat-oznaka">OKVIRNI MESEČNI OBROK</span>
+                    <div class="rezultat-znesek" id="mesecni-obrok">538 € / mesec</div>
+                    <p class="rezultat-opomba">Fiksna obrestna mera 3,9 % • Vključeno 5-letno jamstvo in brezplačen zimski komplet pnevmatik.</p>
+                    <button type="button" class="gumb-primarni polna-sirina" onclick="odpriModal(document.getElementById('kalk-model').selectedOptions[0].text)">Rezerviraj ponudbo financiranja</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="sekcija ugodnosti-in-cenik odkriti">
+            <div class="ugodnosti-pas">
+                <h2>Ugodnosti ob nakupu v našem salonu</h2>
+                <ul class="seznam-prednosti">
+                    <li><strong>5-letna tovarniška garancija</strong> brez omejitve prevoženih kilometrov</li>
+                    <li>Brezplačna testna vožnja izbranega modela še isti dan</li>
+                    <li>Možnost financiranja z 0 % pologom in pooblaščeni servis</li>
+                    <li>Brezplačen komplet zimskih pnevmatik ob nakupu novega vozila</li>
+                </ul>
+            </div>
+
+            <div id="cenik" class="cenik-pas">
+                <h2>Primerjalni cenik modelov (2026)</h2>
+                <div class="tabela-ovoj">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Model</th>
+                                <th>Pogon</th>
+                                <th>Ključna oprema</th>
+                                <th>Cena z DDV</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Horizon City 1.2</strong></td>
+                                <td>Bencinski (85 kW)</td>
+                                <td>Avtomatska klima, tempomat, LED luči</td>
+                                <td class="cena">19.900 €</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Horizon Touring SUV</strong></td>
+                                <td>Hibrid 4x4 (165 kW)</td>
+                                <td>Štirikolesni pogon, kamera 360°, gretje sedežev</td>
+                                <td class="cena">32.500 €</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Horizon Pulse EV</strong></td>
+                                <td>Električni (180 kW)</td>
+                                <td>Toplotna črpalka, digitalni zaslon, hitro polnjenje</td>
+                                <td class="cena">36.900 €</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Horizon Roadster S</strong></td>
+                                <td>Bencinski Turbo (210 kW)</td>
+                                <td>Električna streha, športni sedeži, Apple CarPlay</td>
+                                <td class="cena">41.200 €</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Horizon E-Sport</strong></td>
+                                <td>Električni (310 kW)</td>
+                                <td>Avtopilot, panoramska streha, športno podvozje</td>
+                                <td class="cena">44.800 €</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Horizon Executive GT</strong></td>
+                                <td>Priključni hibrid (240 kW)</td>
+                                <td>Zračno vzmetenje, masažni sedeži, 3D zvok</td>
+                                <td class="cena">49.500 €</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+
+        <footer id="kontakt" class="noga odkriti">
+            <div class="noga-mreza">
+                <div>
+                    <h2>Obiščite nas ali rezervirajte svoj termin</h2>
+                    <p>Salon je odprt vsak delavnik od 8.00 do 18.00 in v soboto od 9.00 do 13.00.</p>
+                </div>
+                <div class="noga-povezave">
+                    <p>Dodatna gradiva za izdelavo strani: <a href="https://www.w3schools.com/html/" target="_blank" rel="noopener">W3Schools HTML</a> | <a href="https://www.w3schools.com/css/" target="_blank" rel="noopener">W3Schools CSS</a></p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    
+    <div id="spec-modal" class="modal-ozadje" role="dialog" aria-modal="true" aria-labelledby="spec-naslov">
+        <div class="modal-okno spec-modal-okno">
+            <button type="button" class="modal-zapri" onclick="zapriSpecifikacije()" aria-label="Zapri podrobnosti">✕</button>
+            <span class="znacka" id="spec-oznaka">TEHNIČNI LIST</span>
+            <h3 id="spec-naslov">Podrobnosti vozila</h3>
+            <p id="spec-opis" class="spec-uvod"></p>
+            <div class="spec-mreza" id="spec-podatki"></div>
+            <div class="spec-oprema-blok">
+                <strong>Serijska oprema in poudarki</strong>
+                <p id="spec-oprema"></p>
+            </div>
+            <div class="spec-noga-gumbi">
+                <button type="button" class="gumb-primarni" id="spec-voznja-gumb">Rezerviraj testno vožnjo</button>
+                <a href="konfigurator.html" class="gumb-sekundarni" target="_blank" rel="noopener noreferrer">Konfiguriraj vozilo →</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="testna-modal" class="modal-ozadje" role="dialog" aria-modal="true" aria-labelledby="modal-naslov">
+        <div class="modal-okno">
+            <button type="button" class="modal-zapri" onclick="zapriModal()" aria-label="Zapri okno">✕</button>
+            <span class="znacka">HITRA REZERVACIJA</span>
+            <h3 id="modal-naslov">Rezervacija testne vožnje</h3>
+            <p id="modal-vozilo-opis">Izbrano vozilo: <strong>Horizon E-Sport</strong></p>
+            <form id="modal-obrazec" class="modal-obrazec">
+                <input type="text" id="modal-ime" placeholder="Ime in priimek" required>
+                <input type="tel" id="modal-tel" placeholder="Telefonska številka" required>
+                <input type="date" id="modal-datum" required>
+                <button type="submit" class="gumb-primarni polna-sirina">Potrdi termin testne vožnje</button>
+            </form>
+            <div id="modal-uspeh" class="modal-uspeh" hidden>
+                Hvala! Vaš termin za vozilo <strong id="uspeh-model"></strong> je rezerviran. Svetovalec vas bo poklical v najkrajšem času.
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('gesturestart', function (e) { e.preventDefault(); }, { passive: false });
+        document.addEventListener('gesturechange', function (e) { e.preventDefault(); }, { passive: false });
+        document.addEventListener('gestureend', function (e) { e.preventDefault(); }, { passive: false });
+        document.addEventListener('touchmove', function (e) {
+            if (e.touches && e.touches.length > 1) { e.preventDefault(); }
+        }, { passive: false });
+        let zadnjiDotik = 0;
+        document.addEventListener('touchend', function (e) {
+            const zdaj = Date.now();
+            if (zdaj - zadnjiDotik <= 300) { e.preventDefault(); }
+            zadnjiDotik = zdaj;
+        }, { passive: false });
+        document.addEventListener('wheel', function (e) {
+            if (e.ctrlKey) { e.preventDefault(); }
+        }, { passive: false });
+        document.addEventListener('keydown', function (e) {
+            if ((e.ctrlKey || e.metaKey) && ['+', '-', '=', '0'].includes(e.key)) {
+                e.preventDefault();
+            }
+        });
+
+        const filterGumbi = document.querySelectorAll('.filter-gumb');
+        const karticeVozil = document.querySelectorAll('#galerija-vozil .kartica-avto');
+        filterGumbi.forEach(gumb => {
+            gumb.addEventListener('click', () => {
+                filterGumbi.forEach(g => g.classList.remove('aktivni-filter'));
+                gumb.classList.add('aktivni-filter');
+                const izbira = gumb.dataset.filter;
+                karticeVozil.forEach(kartica => {
+                    const kat = kartica.dataset.kategorija || '';
+                    if (izbira === 'vse' || kat.includes(izbira)) {
+                        kartica.style.display = 'flex';
+                        kartica.classList.remove('ponovni-vstop');
+                        void kartica.offsetWidth;
+                        kartica.classList.add('ponovni-vstop');
+                    } else {
+                        kartica.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        const kalkModel = document.getElementById('kalk-model');
+        const kalkPolog = document.getElementById('kalk-polog');
+        const kalkMeseci = document.getElementById('kalk-meseci');
+        function posodobiIzracun() {
+            const cena = Number(kalkModel.value);
+            const pologProcent = Number(kalkPolog.value);
+            const meseci = Number(kalkMeseci.value);
+            const znesekPologa = Math.round(cena * (pologProcent / 100));
+            const glavnica = cena - znesekPologa;
+            const obrestnaMera = 0.039 / 12;
+            const obrok = Math.round((glavnica * obrestnaMera) / (1 - Math.pow(1 + obrestnaMera, -meseci)));
+            document.getElementById('polog-izpis').textContent = `${pologProcent} % (${znesekPologa.toLocaleString('sl-SI')} €)`;
+            document.getElementById('meseci-izpis').textContent = `${meseci} mesecev (${meseci / 12} let)`;
+            document.getElementById('mesecni-obrok').textContent = `${obrok.toLocaleString('sl-SI')} € / mesec`;
+        }
+        [kalkModel, kalkPolog, kalkMeseci].forEach(el => el.addEventListener('input', posodobiIzracun));
+        posodobiIzracun();
+
+        const modal = document.getElementById('testna-modal');
+        let izbranModel = 'Horizon E-Sport';
+        function odpriModal(model) {
+            izbranModel = model;
+            document.getElementById('modal-vozilo-opis').innerHTML = `Izbrano vozilo: <strong>${model}</strong>`;
+            document.getElementById('modal-obrazec').hidden = false;
+            document.getElementById('modal-uspeh').hidden = true;
+            modal.classList.add('odprt');
+        }
+        function zapriModal() {
+            modal.classList.remove('odprt');
+        }
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) zapriModal();
+        });
+        document.getElementById('modal-obrazec').addEventListener('submit', (e) => {
+            e.preventDefault();
+            document.getElementById('uspeh-model').textContent = izbranModel;
+            document.getElementById('modal-obrazec').hidden = true;
+            document.getElementById('modal-uspeh').hidden = false;
+        });
+
+        
+        const vozilaSpecifikacije = {
+            avto1: {
+                oznaka: "ELEKTRIČNI KUPE • 310 kW",
+                naziv: "Horizon E-Sport",
+                cena: "44.800 €",
+                opis: "Športni električni kupe z izjemno dinamiko, nizkim težiščem in takojšnjim navorom.",
+                oprema: "Panoramska steklena streha, pametni avtopilot, prilagodljivo športno podvozje, matrični LED žarometi, dvopodročna klimatska naprava.",
+                podatki: [
+                    ["Moč", "310 kW (421 KM)"],
+                    ["Pospešek 0–100 km/h", "3,8 s"],
+                    ["Največja hitrost", "235 km/h"],
+                    ["Pogon", "Električni (AWD)"],
+                    ["Baterija / Doseg", "88 kWh • do 620 km"],
+                    ["Polnjenje (10–80 %)", "24 min (DC hitro)"]
+                ]
+            },
+            avto2: {
+                oznaka: "DRUŽINSKI 4X4 • 7 SEDEŽEV",
+                naziv: "Horizon Touring SUV",
+                cena: "32.500 €",
+                opis: "Vsestranski družinski terenec s sedmimi sedeži, štirikolesnim pogonom in bogato varnostno opremo.",
+                oprema: "Kamera 360°, ogrevani prednji sedeži, prilagodljivi radarski tempomat, električno odpiranje prtljažnih vrat, strešne sani.",
+                podatki: [
+                    ["Moč", "165 kW (224 KM)"],
+                    ["Pospešek 0–100 km/h", "7,4 s"],
+                    ["Največja hitrost", "205 km/h"],
+                    ["Pogon", "Hibrid 4x4 (AWD)"],
+                    ["Prtljažnik", "do 1.980 l (7 sedežev)"],
+                    ["Povprečna poraba", "5,8 l / 100 km"]
+                ]
+            },
+            avto3: {
+                oznaka: "MESTNI KOMPAKT • NIZKA PORABA",
+                naziv: "Horizon City 1.2",
+                cena: "19.900 €",
+                opis: "Kompakten, okreten in izjemno varčen mestni avtomobil za vsakodnevne opravke in enostavno parkiranje.",
+                oprema: "LED dnevne in glavne luči, sprednji in zadnji parkirni senzorji, brezžično zrcaljenje telefona, tempomat, ohranjanje voznega pasu.",
+                podatki: [
+                    ["Moč", "85 kW (115 KM)"],
+                    ["Pospešek 0–100 km/h", "9,8 s"],
+                    ["Največja hitrost", "190 km/h"],
+                    ["Pogon", "Bencinski (FWD), 6-stopenjski"],
+                    ["Povprečna poraba", "4,7 l / 100 km"],
+                    ["Prtljažnik", "340 l"]
+                ]
+            },
+            avto4: {
+                oznaka: "POSLOVNA LIMUZINA • HIBRID",
+                naziv: "Horizon Executive GT",
+                cena: "49.500 €",
+                opis: "Reprezentativna poslovna limuzina z vrhunskim udobjem vožnje, zračnim vzmetenjem in tiho kabino.",
+                oprema: "Prilagodljivo zračno vzmetenje, usnjeni sedeži z masažno funkcijo, 3D prostorsko ozvočenje, Head-Up zaslon, ambientalna osvetlitev.",
+                podatki: [
+                    ["Moč", "240 kW (326 KM)"],
+                    ["Pospešek 0–100 km/h", "5,1 s"],
+                    ["Največja hitrost", "250 km/h"],
+                    ["Pogon", "Priključni hibrid (PHEV)"],
+                    ["Električni doseg", "do 95 km"],
+                    ["Podvozje", "Zračno vzmetenje"]
+                ]
+            },
+            avto5: {
+                oznaka: "ŠPORTNI KABRIOLET • TURBO",
+                naziv: "Horizon Roadster S",
+                cena: "41.200 €",
+                opis: "Dvosedežni športni kabriolet za čiste vozniške užitke pod milim nebom in oster odziv na plin.",
+                oprema: "Električno zložljiva streha (11 s), športni školjkasti sedeži, Apple CarPlay in Android Auto, športni izpušni sistem, zadnji diferencial z zaporo.",
+                podatki: [
+                    ["Moč", "210 kW (286 KM)"],
+                    ["Pospešek 0–100 km/h", "4,6 s"],
+                    ["Največja hitrost", "245 km/h"],
+                    ["Pogon", "Bencinski Turbo (RWD)"],
+                    ["Odpiranje strehe", "11 s (električno)"],
+                    ["Masa vozila", "1.340 kg"]
+                ]
+            },
+            avto6: {
+                oznaka: "ELEKTRIČNI KRIŽANEC • 540 km",
+                naziv: "Horizon Pulse EV",
+                cena: "36.900 €",
+                opis: "Sodoben električni križanec z dolgim dosegom, hitrim polnjenjem in digitalnim kokpitom nove generacije.",
+                oprema: "Toplotna črpalka za optimalen zimski doseg, 12,3-palčni digitalni merilniki, ogrevan volanski obroč, aktivni asistent za avtocesto.",
+                podatki: [
+                    ["Moč", "180 kW (245 KM)"],
+                    ["Pospešek 0–100 km/h", "6,3 s"],
+                    ["Največja hitrost", "195 km/h"],
+                    ["Pogon", "Električni (RWD)"],
+                    ["Doseg WLTP", "540 km"],
+                    ["Polnjenje (10–80 %)", "22 min (DC hitro)"]
+                ]
+            }
+        };
+
+        const specModal = document.getElementById('spec-modal');
+        let aktivniSpecModel = 'Horizon E-Sport';
+
+        function odpriSpecifikacije(slug) {
+            const avto = vozilaSpecifikacije[slug];
+            if (!avto) return;
+            aktivniSpecModel = avto.naziv;
+            document.getElementById('spec-oznaka').textContent = avto.oznaka;
+            document.getElementById('spec-naslov').textContent = `${avto.naziv} – ${avto.cena}`;
+            document.getElementById('spec-opis').textContent = avto.opis;
+            document.getElementById('spec-oprema').textContent = avto.oprema;
+
+            const mreza = document.getElementById('spec-podatki');
+            mreza.innerHTML = avto.podatki.map(([label, val]) => `
+                <div class="spec-postavka">
+                    <span>${label}</span>
+                    <strong>${val}</strong>
+                </div>
+            `).join('');
+
+            specModal.classList.add('odprt');
+        }
+
+        function zapriSpecifikacije() {
+            specModal.classList.remove('odprt');
+        }
+
+        specModal.addEventListener('click', (e) => {
+            if (e.target === specModal) zapriSpecifikacije();
+        });
+
+        document.getElementById('spec-voznja-gumb').addEventListener('click', () => {
+            const izbran = aktivniSpecModel;
+            zapriSpecifikacije();
+            odpriModal(izbran);
+        });
+    
+        const opazovalec = new IntersectionObserver((vnosi) => {
+            vnosi.forEach(vnos => {
+                if (vnos.isIntersecting) {
+                    vnos.target.classList.add('vidno');
+                }
+            });
+        }, { threshold: 0.08 });
+        document.querySelectorAll('.odkriti').forEach(el => opazovalec.observe(el));
+    </script>
+</body>
+</html>
